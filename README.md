@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/bearjhartjen/Lamoka1-half">
+<a href="https://github.com/flamingoandcactus/Lamoka1-half">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="Images/lamoka1-2-header-dark.svg">
 <img alt="Lamoka1/2" src="Images/lamoka1-2-header-light.svg" width="748">
@@ -75,7 +75,7 @@ If you find this product intriguing, consider giving this repo a star. We use PC
 
 
 
-To view our full components list for the Lamoka1/2 unit, check out our [CSV file](HARDWARE/Lamoka1-half%20fab%20files/Lamoka1-half%20BOM.csv), or the [interactive BOM](https://htmlpreview.github.io/?https://raw.githubusercontent.com/bearjhartjen/Lamoka1-half/master/HARDWARE/Kicadfiles/Lamoka1-half/BOM/ibom.html)
+To view our full components list for the Lamoka1/2 unit, check out our [CSV file](HARDWARE/Lamoka1-half%20fab%20files/Lamoka1-half%20BOM.csv), or the [interactive BOM](https://htmlpreview.github.io/?https://raw.githubusercontent.com/flamingoandcactus/Lamoka1-half/master/HARDWARE/Kicadfiles/Lamoka1-half/BOM/ibom.html)
 
 
 
