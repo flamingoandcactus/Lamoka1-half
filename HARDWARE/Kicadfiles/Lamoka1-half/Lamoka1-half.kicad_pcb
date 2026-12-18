@@ -41075,7 +41075,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "TU-1.0"
+	(gr_text "REV-1.0\n"
 		(at 178.18 81.18 270)
 		(layer "F.SilkS")
 		(uuid "7d58e3b8-4b4f-47e6-8a06-8bf935ce9773")
@@ -41084,6 +41084,18 @@
 				(size 3 3)
 				(thickness 0.75)
 				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "NOT FINISHED\n"
+		(at 100.61 77.91 0)
+		(layer "F.SilkS")
+		(uuid "d2000201-c165-47e6-8dca-938c7410d232")
+		(effects
+			(font
+				(size 5 5)
+				(thickness 0.5)
 			)
 			(justify left bottom)
 		)
@@ -57974,37 +57986,6 @@
 		)
 	)
 	(zone
-		(layers "F.Cu" "B.Cu")
-		(uuid "274c647d-c67e-4f31-9d6b-db5a39ec4330")
-		(name "GND RP2354A")
-		(hatch edge 1)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.25)
-		(keepout
-			(tracks allowed)
-			(vias allowed)
-			(pads allowed)
-			(copperpour not_allowed)
-			(footprints allowed)
-		)
-		(placement
-			(enabled no)
-			(sheetname "")
-		)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 130.34 84.8) (xy 130.32 88.59) (xy 134.1 88.61) (xy 134.1 84.81)
-			)
-		)
-	)
-	(zone
 		(net "/Control-Section/3v3")
 		(layers "F.Cu" "B.Cu")
 		(uuid "2c7259eb-e907-468f-ad1c-13c00f80edd9")
@@ -63525,6 +63506,37 @@
 		)
 	)
 	(zone
+		(layers "F.Cu" "B.Cu")
+		(uuid "7fe1c696-0328-4ea5-8387-b7d9c89f940c")
+		(name "GND RP2354A")
+		(hatch edge 1)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 130.34 84.8) (xy 130.32 88.59) (xy 134.1 88.61) (xy 134.1 84.81)
+			)
+		)
+	)
+	(zone
 		(net "/Inversion-Section/G4D")
 		(layers "F.Cu" "B.Cu")
 		(uuid "879c65ca-8e7e-43e9-8874-2da214997bb9")
@@ -63784,7 +63796,7 @@
 	)
 	(zone
 		(layer "B.Cu")
-		(uuid "274c647d-c67e-4f31-9d6b-db5a39ec4330")
+		(uuid "53df0f50-e33a-4537-9d07-6153c50c83b2")
 		(name "LX keepout B")
 		(hatch edge 1)
 		(connect_pads yes
