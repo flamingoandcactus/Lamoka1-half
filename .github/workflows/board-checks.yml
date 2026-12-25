@@ -158,7 +158,7 @@ jobs:
             exit 0
           fi
           git diff --cached --stat
-          if [ "${{ github.event_name }}" = "pull_request" ]; then
+          if [ "${{ github.event_name }}" = "pull_request" ] || [ "${{ github.ref }}" != "refs/heads/master" ]; then
             echo "::error::Generated board files are stale. Run the board checks locally and commit the result."
             exit 1
           fi
